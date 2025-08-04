@@ -1,0 +1,15 @@
+# Configuration file for Netlify.
+# This file tells Netlify how to build and deploy your Next.js site.
+
+[build]
+  # This command tells Netlify to build the Next.js application.
+  command = "next build"
+  
+  # This specifies the directory that contains the built, production-ready site.
+  # For Next.js, this is always the .next directory.
+  publish = ".next"
+
+# This section configures the Next.js runtime on Netlify.
+[functions]
+  directory = ".next/functions"
+  node_bundler = "esbuild"
